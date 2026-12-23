@@ -1,0 +1,12 @@
+{
+  "name": "mosam-portfolio",
+  "deploy": {
+    "install": "echo 'Nothing to install'",
+    "build": "echo 'Plain HTML site, nothing to build'",
+    "output_directory": "public"
+  },
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
